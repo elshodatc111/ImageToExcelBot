@@ -1,0 +1,28 @@
+# Muhim - hech qachon gitga qo'shilmasin
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+venv/
+env/
+.venv/
+
+# Log fayllar
+logs/
+*.log
+
+# Vaqtinchalik fayllar
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+*.tmp
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
